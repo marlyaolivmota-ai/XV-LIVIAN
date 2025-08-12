@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Convidado</title>
+</head>
+<body>
+    <h1>Informações do Convidado</h1>
+    <p id="dados"></p>
+
+    <script>
+        // Pega os parâmetros da URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const nome = urlParams.get('nome');
+        const cpf = urlParams.get('cpf');
+        
+        // Exibe as informações
+        document.getElementById('dados').innerHTML = `Nome: ${nome}<br>CPF: ${cpf}`;
+    </script>
+</body>
+</html>
